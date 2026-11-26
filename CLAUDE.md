@@ -275,9 +275,11 @@ Futuristic HUD / tech-panel, from the brief (section 6) and the wireframe.
 - `.github/workflows/deploy.yml`: push to `main` → lint → build → GitHub
   Pages. Don't push or merge to `main` unless asked; it deploys.
 - **Origin:** `https://jaisorgadgetsllc.github.io`, served at the root.
-  This needs the repo renamed to `jaisorgadgetsllc.github.io` (owner
-  decision). Until then Pages would serve it under
-  `/jaisorgadgets.github.io/` and root-relative links break.
+  The repo is `github.com/jaisorgadgetsllc/jaisorgadgetsllc.github.io`
+  (renamed from `jaisorgadgets.github.io` in Nov 2026). The
+  `<owner>.github.io` name is what makes Pages serve it at the root;
+  under any other name the site moves to a subpath and root-relative
+  links break.
 - Pages from a **private** repo on a personal account needs GitHub Pro.
 - Moving to a custom domain later: change `SITE_ORIGIN` in
   `vite.config.ts`, add `public/CNAME`, and set the domain in the repo's

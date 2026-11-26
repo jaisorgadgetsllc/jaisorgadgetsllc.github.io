@@ -1,4 +1,4 @@
-# jaisorgadgets.github.io
+# jaisorgadgetsllc.github.io
 
 Company website for **Jaisor Gadgets LLC**: product showcase, support and
 manuals hub, and news. A static multi-page site (Vite, React, TypeScript,

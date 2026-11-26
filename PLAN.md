@@ -22,7 +22,7 @@ land; add new ones at the end of the right phase.
 
 ## Phase 2: Go live
 
-- [ ] Rename the repo to `jaisorgadgetsllc.github.io` (Settings > General)
+- [x] Rename the repo to `jaisorgadgetsllc.github.io` (Settings > General)
 - [ ] Confirm GitHub Pro on `jaisorgadgetsllc` (Pages on a private repo)
 - [ ] Settings > Pages > Source: GitHub Actions
 - [ ] Review all copy against the brief; confirm seed news dates
