@@ -106,13 +106,20 @@ const product: Product = {
         "Plain plug",
       ],
     },
+    { kind: "heading", text: "Assembly" },
+    "The 2x200mA assembly guide below covers the build in nine photo steps: feed the panel wires, fit the panels and antenna, mount the charger, battery and board, wire and test, then bolt the base on over the TPU gasket. It lists parts and tools, with a labeled component map.",
+    {
+      kind: "warn",
+      label: "Check polarity",
+      text: "Check polarity on the battery, panels and charger before you connect anything. Never power the radio without its antenna connected.",
+    },
     {
       kind: "note",
       label: "Pairs with",
       text: "The [SNAP Power Controller](/products/snap-power-controller/) drops into SNAP v1.2: four diode-isolated panel inputs, MPPT charging and I2C power telemetry on one board. No separate diodes needed.",
     },
   ],
-  guides: [],
+  guides: ["snap-2x200ma"],
   openDesign: {
     makerworld: "https://makerworld.com/en/models/3360988",
   },

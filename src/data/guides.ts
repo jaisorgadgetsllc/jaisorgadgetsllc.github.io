@@ -9,6 +9,7 @@ export type GuideId =
   | "t114-basic-case"
   | "t096-basic-case"
   | "switch-clip"
+  | "snap-2x200ma"
   | "snap-power-controller";
 
 export interface Guide {
@@ -65,6 +66,15 @@ export const guides: Guide[] = [
     href: "/guides/switch-belt-clip-assembly-guide.pdf",
     pages: 3,
     sizeLabel: "0.9 MB",
+  },
+  {
+    id: "snap-2x200ma",
+    title: "SNAP v1.2 Assembly Guide: 2x200mA",
+    description:
+      "Parts and tools, a labeled component map and 9 photo steps: panels, antenna, wiring, test and sealing.",
+    href: "/guides/snap-2x200ma-assembly-guide.pdf",
+    pages: 2,
+    sizeLabel: "1.1 MB",
   },
   {
     id: "snap-power-controller",
