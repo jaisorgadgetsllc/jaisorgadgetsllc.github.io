@@ -139,6 +139,7 @@ const product: Product = {
         "*Basic case:* the same clip fits, without the gasket.",
       ],
     },
+    "Already have a case? The clip is coming soon on its own as the [Power Switch Belt Clip Upgrade](/products/power-switch-belt-clip/).",
     {
       kind: "note",
       label: "Charging",

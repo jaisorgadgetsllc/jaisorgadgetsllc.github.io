@@ -40,7 +40,9 @@ land; add new ones at the end of the right phase.
 - [ ] Wiring diagrams / pinouts as their own Support category
 - [ ] Hackaday.io and MakerWorld profile links once public URLs exist
 - [ ] Tindie store: `tindieUrl` field + second buy button when live
-- [ ] Lightbox for gallery images (hi-res tier, like the personal site)
+- [x] Lightbox for gallery images (hi-res tier, like the personal site)
+- [ ] `-hires` photo tier for the other products (only the switch belt
+      clip has one; the rest open the 1600px photo)
 
 ## Phase 4: Polish
 

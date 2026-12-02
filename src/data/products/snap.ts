@@ -15,7 +15,7 @@ const product: Product = {
   name: "SNAP Solar Node Adaptable Platform",
   model: "SNAP v1.2",
   category: "solar",
-  order: 3,
+  order: 4,
   summary:
     "A solar enclosure platform for LoRa mesh nodes. The antenna goes top or bottom, SMA or N-type. Free ports take a mount, magnet, hook or power switch.",
   hook: {

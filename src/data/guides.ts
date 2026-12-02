@@ -9,6 +9,7 @@ export type GuideId =
   | "t114-basic-case"
   | "t096-basic-case"
   | "switch-clip"
+  | "switch-clip-upgrade"
   | "snap-2x200ma"
   | "snap-power-controller";
 
@@ -66,6 +67,15 @@ export const guides: Guide[] = [
     href: "/guides/switch-belt-clip-assembly-guide.pdf",
     pages: 3,
     sizeLabel: "0.9 MB",
+  },
+  {
+    id: "switch-clip-upgrade",
+    title: "Power Switch Belt Clip Upgrade Guide: Weather-Resistant Case",
+    description:
+      "Labeled parts photo, how the power board connects and safety, then 5 photo steps to fit the switch clip and gasket.",
+    href: "/guides/weatherproof-switch-belt-clip-upgrade-guide.pdf",
+    pages: 2,
+    sizeLabel: "1.1 MB",
   },
   {
     id: "snap-2x200ma",

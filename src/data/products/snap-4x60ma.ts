@@ -22,7 +22,7 @@ const product: Product = {
   name: "SNAP Four-Panel Solar Node Enclosure",
   model: "SNAP v1.2 / 4x60mA",
   category: "solar",
-  order: 5,
+  order: 6,
   status: "coming-soon",
   summary:
     "Four-panel SNAP v1.2 solar enclosure for LoRa mesh nodes. One 60 mA panel on each face takes sun from every direction. Coming soon, not for sale yet.",

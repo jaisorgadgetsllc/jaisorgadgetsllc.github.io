@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { ChevronRight, Download, ExternalLink, FileText, FlaskConical, Box, Newspaper } from "lucide-react";
+import { ChevronRight, Download, ExternalLink, FileText, FlaskConical, Box, Maximize2, Newspaper } from "lucide-react";
 import { SiEtsy, SiGithub } from "react-icons/si";
 import { Blocks } from "../components/Blocks";
 import { Inline } from "../components/Inline";
 import { Layout } from "../components/Layout";
+import { Lightbox } from "../components/Lightbox";
 import { ProductArt } from "../components/ProductCard";
 import { guideById } from "../data/guides";
 import { buyLinks, formatPrice, isComingSoon, type Product } from "../data/products";
@@ -54,14 +55,14 @@ export function ProductPage({ product }: { product: Product }) {
           <p className="mt-5 text-base">{product.summary}</p>
 
           <div className="mt-6 border-t border-line pt-5">
-            {soon ? (
-              <div>
-                <p className="flex items-center gap-2 font-mono text-sm tracking-wider text-magenta uppercase">
-                  <FlaskConical aria-hidden className="size-4" />
-                  Coming soon / not for sale yet
-                </p>
-                <p className="mt-2 text-sm">Price, colors and kit contents are not set. Watch the news page for the release.</p>
-              </div>
+            {soon && (
+              <p className="mb-3 flex items-center gap-2 font-mono text-sm tracking-wider text-magenta uppercase">
+                <FlaskConical aria-hidden className="size-4" />
+                Coming soon / not for sale yet
+              </p>
+            )}
+            {soon && product.prices.length === 0 ? (
+              <p className="text-sm">Price, colors and kit contents are not set. Watch the news page for the release.</p>
             ) : product.prices.length > 0 ? (
               <dl className="space-y-2">
                 {product.prices.map((line) => (
@@ -77,7 +78,12 @@ export function ProductPage({ product }: { product: Product }) {
             ) : (
               <p className="font-mono text-sm tracking-wider uppercase">Price and availability on Etsy</p>
             )}
-            {product.pricesAsOf && (
+            {soon && product.prices.length > 0 && (
+              <p className="mt-3 text-xs text-dim">
+                Planned prices. Not on Etsy yet; watch the news page for the release.
+              </p>
+            )}
+            {!soon && product.pricesAsOf && (
               <p className="mt-3 text-xs text-dim">
                 Regular Etsy prices, {product.pricesAsOf}. Etsy has the current price and stock.
               </p>
@@ -202,17 +208,45 @@ export function ProductPage({ product }: { product: Product }) {
   );
 }
 
-/** Main image plus clickable thumbnails. Falls back to the placeholder. */
+/**
+ * Main image plus clickable thumbnails. Falls back to the placeholder.
+ * The main image opens the full-screen `Lightbox`. It is a real link to the
+ * hi-res file, so the file still opens if the script never runs. It focuses
+ * itself on click: the Lightbox hands focus back to whatever had it when
+ * it opened, and browsers don't focus a clicked link.
+ */
 function Gallery({ product }: { product: Product }) {
   const [index, setIndex] = useState(0);
+  const [viewing, setViewing] = useState(false);
   const images = product.gallery;
   const current = images[index];
 
   return (
     <div>
       <div className="hud hud-sm p-1.5">
-        <ProductArt image={current} fit="contain" className="aspect-[4/3]" />
+        {current ? (
+          <a
+            href={current.full ?? current.src}
+            onClick={(event) => {
+              event.preventDefault();
+              event.currentTarget.focus();
+              setViewing(true);
+            }}
+            className="group relative block cursor-zoom-in"
+          >
+            <ProductArt image={current} fit="contain" className="aspect-[4/3]" />
+            <span className="absolute right-2 bottom-2 flex items-center gap-1.5 border border-line bg-ink/80 px-2 py-1 font-mono text-[0.65rem] tracking-[0.2em] text-cyan uppercase transition group-hover:border-cyan">
+              <Maximize2 aria-hidden className="size-3.5" />
+              Full size
+            </span>
+          </a>
+        ) : (
+          <ProductArt fit="contain" className="aspect-[4/3]" />
+        )}
       </div>
+      {viewing && (
+        <Lightbox images={images} index={index} onIndex={setIndex} onClose={() => setViewing(false)} />
+      )}
       {images.length > 1 && (
         <ul className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-6" aria-label="Product photos">
           {images.map((img, i) => (

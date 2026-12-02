@@ -144,6 +144,7 @@ jaisorgadgetsllc.github.io/
 │   │   ├── Logo.tsx              Inline SVG mark + wordmark
 │   │   ├── ProductCard.tsx       Catalog tile + ProductArt
 │   │   ├── NewsCard.tsx          Home-page news teaser
+│   │   ├── Lightbox.tsx          Full-screen gallery viewer
 │   │   ├── Blocks.tsx            Renders body blocks (paragraph, list, table, note…)
 │   │   ├── Inline.tsx            `code`, [link](href), *bold*, _italic_
 │   │   └── NotFound.tsx

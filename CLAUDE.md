@@ -83,6 +83,7 @@ src/components/
   Logo.tsx            # inline SVG J-hex mark + wordmark
   ProductCard.tsx     # catalog tile + ProductArt (photo or "photo pending" line art)
   NewsCard.tsx        # home-page news teaser
+  Lightbox.tsx        # full-screen viewer for the product gallery (native <dialog>)
   Blocks.tsx          # renders Block[] (paragraph, heading, list, note/warn, steps, table)
   Inline.tsx          # inline markup: `code`, [label](href), *bold*, _italic_
 src/data/
@@ -148,8 +149,9 @@ public/
   or `YYYY-MM` when only the month is known; don't invent a day.
 - **Coming-soon products**, two kinds:
   - with photos and specs: a normal product (all four steps above) with
-    `status: "coming-soon"` and `prices: []`. The page shows "Not for sale
-    yet" instead of prices and Buy; the catalog lists it under "Coming
+    `status: "coming-soon"`. The page shows "Not for sale yet" and no Buy
+    button; with `prices: []` it says the price is not set, with prices
+    it lists them as planned prices (e.g. `power-switch-belt-clip`); the catalog lists it under "Coming
     next" (not in the grid or category counts); the home page leaves it
     out. Announce it with a `kind: "upcoming"` news item. Example:
     `snap-4x60ma`. When it goes on sale, drop `status`, add prices.
@@ -178,6 +180,14 @@ public/
   Drive `Claude/JaisorGadgets` folder); prefer the `snap-power-controller-*`
   files over the older `scm-*` duplicates. Every image needs real `alt`
   text describing the subject.
+- **Hi-res tier (optional).** A gallery photo may also set `full`: an
+  imported `<name>-hires.jpg` beside it, ~2560px long edge, q85, roughly
+  0.8–1 MB, from the same source and crop. Clicking the main gallery
+  photo opens it in `Lightbox`; without `full` the viewer shows the
+  1600px `src`. Not the camera original: 2560px exceeds any display.
+  The main photo is a real `<a href>` to that file (the handler opens the
+  viewer), so the file still opens if the script never runs. So far only
+  `power-switch-belt-clip` has `-hires` files.
 - **`Lum/` folders hold the better photos.** In the owner's Drive, a
   `Lum/` subfolder holds processed (higher-quality) versions of the photos
   beside it. When the same shot exists in both, use the `Lum/` copy. The

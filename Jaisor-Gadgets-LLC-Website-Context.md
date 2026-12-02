@@ -24,7 +24,7 @@ Short version:
 | Entity | California single-member LLC, formed Nov 2026 |
 | Founder / owner | Jordan Marinov |
 | Location | Orange County, Southern California, USA |
-| Contact email | jaisorgadgets.llc@gmail.com |
+| Contact email | info@jaisorgadgets.com (site, from Dec 2026; previously jaisorgadgets.llc@gmail.com) |
 | Main sales channel | Etsy: https://www.etsy.com/shop/JaisorGadgets |
 | Other channels | Tindie store (being set up, Nov 2026) |
 | Community | Hackaday.io (joined Nov 2026), MakerWorld (free models) |

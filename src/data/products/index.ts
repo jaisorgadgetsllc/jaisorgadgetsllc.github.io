@@ -16,6 +16,11 @@ export interface ProductImage {
   src: string;
   /** What the photo shows. Describe the subject, not the listing. */
   alt: string;
+  /**
+   * Optional hi-res tier for the full-screen viewer: an imported
+   * `*-hires.jpg`, ~2560 px long edge, q85. The viewer falls back to `src`.
+   */
+  full?: string;
 }
 
 export interface PriceLine {
@@ -68,7 +73,8 @@ export interface Product {
   /**
    * "coming-soon": not for sale yet. The page shows photos and specs but
    * no price or Buy button; the catalog lists it under "Coming next" and
-   * the home page leaves it out. Keep `prices` empty.
+   * the home page leaves it out. `prices` may be empty ("not set") or
+   * hold planned prices, shown as such; there is never a Buy button.
    */
   status?: "coming-soon";
 }

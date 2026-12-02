@@ -11,7 +11,7 @@ export const site = {
   pitch:
     "Hobby electronics, custom circuit boards and 3D-printed enclosures for makers. Designed, printed, soldered and tested in small batches in Southern California.",
   location: "Orange County, Southern California, USA",
-  email: "jaisorgadgets.llc@gmail.com",
+  email: "info@jaisorgadgets.com",
   etsyShop: "https://www.etsy.com/shop/JaisorGadgets",
   founder: "Jordan Marinov",
   founded: "2026",
