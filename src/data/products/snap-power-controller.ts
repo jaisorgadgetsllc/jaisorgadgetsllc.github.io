@@ -15,7 +15,7 @@ const product: Product = {
   name: "SNAP Power Controller",
   model: "v1.0",
   category: "boards",
-  order: 4,
+  order: 5,
   summary:
     "MPPT solar charger, power sensor, per-panel diodes and switch ports on one 56.5 × 29 mm board. Built for multi-panel micro solar builds such as remote mesh nodes.",
   hook: {

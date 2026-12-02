@@ -108,6 +108,7 @@ const product: Product = {
     "The battery must be this size to fit. Assembly takes four steps; the guides below have labeled photos for each.",
     { kind: "heading", text: "Power-switch belt clip" },
     "The power-switch belt clip from the weather-resistant case fits the Basic case too. It is a belt clip with a latching on/off push switch, held by the same two 25 mm bolts. The switch sits in the battery's red (+) line; the black (−) leads join straight through. Fitting it takes two JST 1.25 mm leads, heat-shrink and a soldering iron. The switch-clip guide below has the steps.",
+    "It is coming soon on its own as the [Power Switch Belt Clip Upgrade](/products/power-switch-belt-clip/).",
     {
       kind: "note",
       label: "Charging",

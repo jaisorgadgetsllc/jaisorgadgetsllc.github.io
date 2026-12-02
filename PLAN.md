@@ -22,7 +22,7 @@ land; add new ones at the end of the right phase.
 
 ## Phase 2: Go live
 
-- [ ] Rename the repo to `jaisorgadgetsllc.github.io` (Settings > General)
+- [x] Rename the repo to `jaisorgadgetsllc.github.io` (Settings > General)
 - [ ] Confirm GitHub Pro on `jaisorgadgetsllc` (Pages on a private repo)
 - [ ] Settings > Pages > Source: GitHub Actions
 - [ ] Review all copy against the brief; confirm seed news dates
@@ -35,11 +35,14 @@ land; add new ones at the end of the right phase.
 - [x] Photos for the Basic Heltec Mesh Node Case (card + gallery)
 - [ ] SNAP v1.2 4x60mA price, colors and kit contents
 - [x] Assembly guides for the Basic case (`T114`, `T096`) and the power-switch belt clip (PDF)
-- [ ] Assembly guide for SNAP v1.2 (PDF), if made
+- [x] Assembly guide for SNAP v1.2 2x200mA (PDF)
+- [ ] Assembly guide for SNAP v1.2 4x60mA (PDF), if made
 - [ ] Wiring diagrams / pinouts as their own Support category
 - [ ] Hackaday.io and MakerWorld profile links once public URLs exist
 - [ ] Tindie store: `tindieUrl` field + second buy button when live
-- [ ] Lightbox for gallery images (hi-res tier, like the personal site)
+- [x] Lightbox for gallery images (hi-res tier, like the personal site)
+- [ ] `-hires` photo tier for the other products (only the switch belt
+      clip has one; the rest open the 1600px photo)
 
 ## Phase 4: Polish
 
